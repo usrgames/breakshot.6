@@ -1,0 +1,13 @@
+Copyright (c) 2026 KOHANTIC LLC. All rights reserved.
+
+KOHANTIC LLC lets anyone download breakshot's releases, from usr.games or from
+github.com/usrgames/breakshot.6, install them and play them, free of charge. That is all it
+allows: not to sell them, to share copies of them anywhere else, or to change them.
+
+breakshot is given as it is, with no promise of any kind, and KOHANTIC LLC is not liable for
+any harm that comes of using it, as far as the law allows.
+
+breakshot v0.9.0 and every version before it were released under the MIT License, and stay
+under it. The LICENSE file of each of those versions holds its terms.
+
+The modules breakshot is built from keep their own licenses, listed in NOTICES.
