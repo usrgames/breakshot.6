@@ -12,7 +12,7 @@ With [tty1](https://usr.games/tty1), the usr.games launcher:
 tty1 install breakshot
 ```
 
-Or by hand, from the [latest release](https://github.com/usrgames/breakshot.6/releases/latest): take the archive for your system, `breakshot_OS_ARCH.tar.gz` (`darwin` or `linux`, `arm64` or `amd64`), with `manifest.json` and `manifest.json.sig`. Check them as [KEYS.md](https://github.com/usrgames/usr.games/blob/main/KEYS.md#check-a-release-by-hand) says, then unpack the archive and run `./breakshot`.
+Or by hand, from the [latest release](https://github.com/usrgames/breakshot.6/releases/latest): take the archive for your system, `breakshot_OS_ARCH.tar.gz` (`darwin` or `linux`, `arm64` or `amd64`, or `windows`, `amd64` only), with `manifest.json` and `manifest.json.sig`. Check them as [KEYS.md](https://github.com/usrgames/usr.games/blob/main/KEYS.md#check-a-release-by-hand) says, then unpack the archive and run `./breakshot`.
 
 It needs a terminal that shows true color, 80 columns by 24 rows or more.
 
