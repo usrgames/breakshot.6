@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   publish:
-    uses: usrgames/.github/.github/workflows/publish.yml@8383ba303422fc225d9b0481f80e104ab32b718e
+    uses: usrgames/.github/.github/workflows/publish.yml@b3ae837ec9cff685e2e1d18b7f656352332f9804
     # The half reads the draft and publishes the release.
     permissions:
       contents: write
